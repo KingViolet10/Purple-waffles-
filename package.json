@@ -1,0 +1,1 @@
+{  "name": "bryte-monorepo",  "private": true,  "version": "0.1.0",  "workspaces": [    "apps/*",    "packages/*"  ],  "scripts": {    "dev:web": "pnpm --filter @bryte/web dev",    "dev:mobile": "pnpm --filter @bryte/mobile start",    "dev:backend": "pnpm --filter @bryte/backend dev",    "lint": "pnpm -w lint",    "build": "pnpm -w build",    "test": "pnpm -w test"  }}
