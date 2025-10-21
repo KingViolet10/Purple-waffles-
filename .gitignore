@@ -1,0 +1,25 @@
+# Node
+node_modules/
+.pnpm-store/
+pnpm-lock.yaml
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Next.js
+.next
+out
+
+# Expo
+.expo
+.expo-shared
+
+# Prisma
+prisma/dev.db
+
+# Misc
+.DS_Store
+.env.local
+.env.*.local
